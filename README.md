@@ -1,5 +1,7 @@
 # Généalogie
 
+[Explore the family tree on GitHub Pages](https://charles-blouin.github.io/genealogie/)
+
 A public, static, interactive genealogie website built with React, TypeScript, Vite and D3-ready data structures.
 
 ## Local development
